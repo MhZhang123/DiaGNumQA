@@ -1,0 +1,7 @@
+# Optional local-model reproduction environment.
+# This file is intentionally separated because vLLM installation is
+# platform-, CUDA-, and driver-dependent.
+
+vllm==0.31.0
+torch==2.13.0
+transformers==5.17.0

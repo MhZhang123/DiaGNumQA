@@ -1,0 +1,10 @@
+model_id,display_name,scope,provider,served_model,selected_configuration,api_key_env,base_url_env,extra_body_json,max_output_tokens,slug
+local-gemma-3-27b-it,Gemma-3-27B-IT,local,vllm,Gemma-3-27B-IT,standard_full,,LOCAL_GEMMA_BASE_URL,{},1024,gemma-3-27b-it
+local-medgemma-27b-text-it,MedGemma-27B-Text-IT,local,vllm,MedGemma-27B-Text-IT,standard_full,,LOCAL_MEDGEMMA_BASE_URL,{},1024,medgemma-27b-text-it
+local-huatuogpt-3-32b,HuatuoGPT-3-32B,local,vllm,huatuogpt3-32b,thinking_disabled_matched,,LOCAL_HUATUOGPT_BASE_URL,"{""chat_template_kwargs"":{""enable_thinking"":false}}",1024,huatuogpt-3-32b
+local-qwen3-32b-awq,Qwen3-32B-AWQ,local,vllm,Qwen3-32B-AWQ,thinking_disabled_matched,,LOCAL_QWEN3_BASE_URL,"{""chat_template_kwargs"":{""enable_thinking"":false}}",1024,qwen3-32b-awq
+local-lingshu-7b,Lingshu-7B,local,vllm,Lingshu-7B,standard_full,,LOCAL_LINGSHU_BASE_URL,{},1024,lingshu-7b
+local-qwen2-5-vl-7b-instruct,Qwen2.5-VL-7B-Instruct,local,vllm,Qwen2.5-VL-7B-Instruct,standard_full,,LOCAL_QWEN25_BASE_URL,{},1024,qwen2-5-vl-7b-instruct
+hosted-deepseek-v4-1-flash,DeepSeek-V4.1-Flash-1017,hosted,deepseek,deepseek-flash,thinking_disabled,DEEPSEEK_API_KEY,DEEPSEEK_BASE_URL,"{""thinking"":{""type"":""disabled""}}",4096,deepseek-v4-1-flash
+hosted-gpt-6-1-sol,GPT-6.1-Sol,hosted,gateway,gpt-6.1-sol,reasoning_effort_low,GPT_API_KEY,GPT_BASE_URL,{},4096,gpt-6-1-sol
+hosted-qwen4-max,Qwen4-Max,hosted,dashscope-batch,qwen4-max,thinking_disabled,DASHSCOPE_API_KEY,QWEN_BASE_URL,"{""enable_thinking"":false}",4096,qwen4-max

@@ -1,0 +1,122 @@
+{
+  "method": "Paired question-level percentile bootstrap, retaining six comparisons per question",
+  "repetitions": 20000,
+  "seed": 260829,
+  "models": [
+    "Qwen3-32B-AWQ",
+    "HuatuoGPT-3-32B"
+  ],
+  "prompt_modes": [
+    "zero-shot-direct",
+    "zero-shot-cot",
+    "one-shot-cot"
+  ],
+  "source_files": {
+    "Qwen3-32B-AWQ/zero-shot-direct": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/zero-shot-direct/Qwen3-32B-AWQ/EXP_ZERO_SHOT_DIRECT_THINKING_20261121_114930_06A8_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/zero-shot-direct/Qwen3-32B-AWQ/EXP_ZERO_SHOT_DIRECT_NO_THINKING_20261121_164948_03D0_results.json"
+    },
+    "Qwen3-32B-AWQ/zero-shot-cot": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/zero-shot-cot/Qwen3-32B-AWQ/EXP_ZERO_SHOT_COT_THINKING_20261121_114930_8994_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/zero-shot-cot/Qwen3-32B-AWQ/EXP_ZERO_SHOT_COT_NO_THINKING_20261121_164948_8E68_results.json"
+    },
+    "Qwen3-32B-AWQ/one-shot-cot": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/one-shot-cot/Qwen3-32B-AWQ/EXP_ONE_SHOT_COT_THINKING_20261121_114930_B7D9_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/one-shot-cot/Qwen3-32B-AWQ/EXP_ONE_SHOT_COT_NO_THINKING_20261121_164948_7095_results.json"
+    },
+    "HuatuoGPT-3-32B/zero-shot-direct": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/zero-shot-direct/HuatuoGPT-3-32B/EXP_ZERO_SHOT_DIRECT_THINKING_20261121_114945_0182_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/zero-shot-direct/HuatuoGPT-3-32B/EXP_ZERO_SHOT_DIRECT_NO_THINKING_20261121_165003_CC8B_results.json"
+    },
+    "HuatuoGPT-3-32B/zero-shot-cot": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/zero-shot-cot/HuatuoGPT-3-32B/EXP_ZERO_SHOT_COT_THINKING_20261121_114945_3193_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/zero-shot-cot/HuatuoGPT-3-32B/EXP_ZERO_SHOT_COT_NO_THINKING_20261121_165002_A2A7_results.json"
+    },
+    "HuatuoGPT-3-32B/one-shot-cot": {
+      "on": "[SOURCE_RESULTS]/thinking-enabled/one-shot-cot/HuatuoGPT-3-32B/EXP_ONE_SHOT_COT_THINKING_20261121_114945_866F_results.json",
+      "off": "[SOURCE_RESULTS]/thinking-disabled-matched/one-shot-cot/HuatuoGPT-3-32B/EXP_ONE_SHOT_COT_NO_THINKING_20261121_165003_1FC0_results.json"
+    }
+  },
+  "rows": [
+    {
+      "task": "Overall",
+      "questions": 1232,
+      "paired_comparisons": 7392,
+      "on_correct": 3920,
+      "off_correct": 3725,
+      "on_only_correct": 824,
+      "off_only_correct": 629,
+      "both_correct": 3096,
+      "both_wrong": 2843,
+      "on_parse_failures": 30,
+      "off_parse_failures": 2,
+      "on_truncated": 38,
+      "off_truncated": 0,
+      "on_accuracy_percent": 53.03030303030303,
+      "off_accuracy_percent": 50.39231601731602,
+      "delta_percentage_points": 2.637987012987013,
+      "ci_95_low_percentage_points": 1.2581168831168827,
+      "ci_95_high_percentage_points": 4.017857142857146
+    },
+    {
+      "task": "Diagnosis",
+      "questions": 449,
+      "paired_comparisons": 2694,
+      "on_correct": 1524,
+      "off_correct": 1426,
+      "on_only_correct": 303,
+      "off_only_correct": 205,
+      "both_correct": 1221,
+      "both_wrong": 965,
+      "on_parse_failures": 10,
+      "off_parse_failures": 2,
+      "on_truncated": 12,
+      "off_truncated": 0,
+      "on_accuracy_percent": 56.57015590200445,
+      "off_accuracy_percent": 52.932442464736454,
+      "delta_percentage_points": 3.637713437268003,
+      "ci_95_low_percentage_points": 1.2249443207126947,
+      "ci_95_high_percentage_points": 6.05048255382331
+    },
+    {
+      "task": "Treatment",
+      "questions": 400,
+      "paired_comparisons": 2400,
+      "on_correct": 1169,
+      "off_correct": 1125,
+      "on_only_correct": 235,
+      "off_only_correct": 191,
+      "both_correct": 934,
+      "both_wrong": 1040,
+      "on_parse_failures": 12,
+      "off_parse_failures": 0,
+      "on_truncated": 15,
+      "off_truncated": 0,
+      "on_accuracy_percent": 48.708333333333336,
+      "off_accuracy_percent": 46.875,
+      "delta_percentage_points": 1.8333333333333333,
+      "ci_95_low_percentage_points": -0.2916666666666667,
+      "ci_95_high_percentage_points": 3.958333333333334
+    },
+    {
+      "task": "Follow-up",
+      "questions": 383,
+      "paired_comparisons": 2298,
+      "on_correct": 1227,
+      "off_correct": 1174,
+      "on_only_correct": 286,
+      "off_only_correct": 233,
+      "both_correct": 941,
+      "both_wrong": 838,
+      "on_parse_failures": 8,
+      "off_parse_failures": 0,
+      "on_truncated": 11,
+      "off_truncated": 0,
+      "on_accuracy_percent": 53.39425587467363,
+      "off_accuracy_percent": 51.087902523933856,
+      "delta_percentage_points": 2.3063533507397738,
+      "ci_95_low_percentage_points": -0.2175805047867709,
+      "ci_95_high_percentage_points": 4.873803307223675
+    }
+  ]
+}

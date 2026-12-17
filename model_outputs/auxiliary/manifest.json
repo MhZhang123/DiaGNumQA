@@ -1,0 +1,41 @@
+{
+  "archive_schema_version": "selected-v1",
+  "purpose": "Non-primary configuration comparisons and supplementary analyses",
+  "excluded": [
+    "checkpoint files",
+    "server logs",
+    "server paths",
+    "unselected raw runs"
+  ],
+  "files": [
+    "deepseek_configuration_comparison/by_prompt.csv",
+    "deepseek_configuration_comparison/paired_comparison.csv",
+    "deepseek_configuration_comparison/six_runs_summary.csv",
+    "deepseek_configuration_comparison/six_runs_summary.md",
+    "fine_tuning_paired_bootstrap/per_question_paired_differences.csv",
+    "fine_tuning_paired_bootstrap/plot_fine_tuning_gain.py",
+    "fine_tuning_paired_bootstrap/pooled_fine_tuning_gain.csv",
+    "fine_tuning_paired_bootstrap/pooled_fine_tuning_gain.json",
+    "fine_tuning_paired_bootstrap/pooled_fine_tuning_gain.md",
+    "fine_tuning_paired_bootstrap/pooled_fine_tuning_gain_95ci.pdf",
+    "fine_tuning_paired_bootstrap/pooled_fine_tuning_gain_95ci.png",
+    "gpt_configuration_comparison/six_runs_summary.csv",
+    "gpt_configuration_comparison/six_runs_summary.md",
+    "local_cot_runs/six_model_summary.csv",
+    "local_cot_runs/six_model_summary.md",
+    "local_zero_shot_direct/paired_comparisons.csv",
+    "local_zero_shot_direct/six_model_comparison.json",
+    "local_zero_shot_direct/six_model_comparison.md",
+    "local_zero_shot_direct/six_model_summary.csv",
+    "qwen_configuration_comparison/integrity_audit.json",
+    "qwen_configuration_comparison/six_runs_summary.csv",
+    "qwen_configuration_comparison/six_runs_summary.md",
+    "thinking_toggle_comparison/thinking_enabled_vs_disabled.json",
+    "thinking_toggle_comparison/thinking_enabled_vs_disabled.md",
+    "thinking_toggle_comparison/thinking_enabled_vs_disabled_by_run.csv",
+    "thinking_toggle_paired_bootstrap/per_question_paired_differences.csv",
+    "thinking_toggle_paired_bootstrap/thinking_toggle_pooled_gain.csv",
+    "thinking_toggle_paired_bootstrap/thinking_toggle_pooled_gain.json",
+    "thinking_toggle_paired_bootstrap/thinking_toggle_pooled_gain.md"
+  ]
+}

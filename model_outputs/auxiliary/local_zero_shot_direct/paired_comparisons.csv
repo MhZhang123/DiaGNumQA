@@ -1,0 +1,4 @@
+left,right,left_only,right_only,both_correct,both_wrong,right_minus_left_percentage_points,source_cluster_bootstrap_95_low_pp,source_cluster_bootstrap_95_high_pp,source_document_count,mcnemar_exact_two_sided_p
+Qwen3-32B-AWQ,HuatuoGPT-3-32B,85,87,496,564,0.16233766233766234,-2.1316033364226135,2.719298245614035,53,0.9392502353738346
+Qwen2.5-VL-7B-Instruct,Lingshu-7B,75,77,382,698,0.16233766233766234,-1.9891500904159132,2.07532667179093,53,0.9353893704780424
+Gemma-3-27B-IT,MedGemma-27B-Text-IT,87,96,516,533,0.7305194805194806,-1.5625,2.862254025044723,53,0.5543865913391656

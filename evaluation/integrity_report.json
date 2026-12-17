@@ -1,0 +1,90 @@
+{
+  "schema_version": "v1",
+  "record_count": 1232,
+  "source_count": 54,
+  "checks": [
+    {
+      "name": "record_count",
+      "status": "pass",
+      "value": 1232
+    },
+    {
+      "name": "unique_question_id",
+      "status": "pass",
+      "value": 1232
+    },
+    {
+      "name": "content_field_removed",
+      "status": "pass",
+      "value": true
+    },
+    {
+      "name": "json_jsonl_identical",
+      "status": "pass",
+      "value": true
+    },
+    {
+      "name": "stage_values",
+      "status": "pass",
+      "value": {
+        "Diagnosis": 449,
+        "Follow-up": 383,
+        "Treatment": 400
+      }
+    },
+    {
+      "name": "region_values",
+      "status": "pass",
+      "value": {
+        "China": 550,
+        "Europe": 182,
+        "United States": 500
+      }
+    },
+    {
+      "name": "year_values",
+      "status": "pass",
+      "value": {
+        "2024": 436,
+        "2025": 388,
+        "2026": 408
+      }
+    },
+    {
+      "name": "source_registry_rows",
+      "status": "pass",
+      "value": 54
+    },
+    {
+      "name": "source_registry_linkage",
+      "status": "pass",
+      "value": true
+    },
+    {
+      "name": "checksums",
+      "status": "pass",
+      "value": [
+        {
+          "file": "DiaGNumQA_diabetes_guideline_questions_v1.json",
+          "sha256": "c42b63d0edf7bbed762f6b5f0528db712a4aabed503e3788bb96f22428dcd005"
+        },
+        {
+          "file": "DiaGNumQA_diabetes_guideline_questions_v1.jsonl",
+          "sha256": "11444d8e19faba708e618a45ef9ad8011e8edecda56a7263dd9475b1ff592b19"
+        },
+        {
+          "file": "data_dictionary.csv",
+          "sha256": "eeac83a3900a9b8d10fb528c0535b7cd74822820d272000bfbf140fd60114b89"
+        },
+        {
+          "file": "source_registry.csv",
+          "sha256": "8a9b9e35da381617ff85ca3a70b6f5000c80518dcfac4917d4899d8d7050bc52"
+        },
+        {
+          "file": "source_identifier_aliases.csv",
+          "sha256": "0bfe40d5b7ee140b9585cb8b2e423263e185bc2d36a3493244ae9b1e37e6075c"
+        }
+      ]
+    }
+  ]
+}

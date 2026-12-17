@@ -1,0 +1,6 @@
+Clinical task: {task}.
+Work through the clinical facts step by step in English. Keep the explanation concise and show it under 'Reasoning:'. The final line must be 'Final answer:' followed by valid JSON with only a numeric value. For a range, use [lower, upper].
+{demonstration}Now answer this {task} question:
+{question}
+
+Reasoning:

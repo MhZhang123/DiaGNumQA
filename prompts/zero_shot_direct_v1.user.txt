@@ -1,0 +1,11 @@
+You are a highly rigorous clinical medicine expert. Answer the following clinical question using your medical knowledge. Return only the requested numerical value.
+
+{question}
+
+[Output format]
+Return exactly one line of JSON containing only the value field.
+For one number: {"value":<number>}
+For a range: {"value":[<lower number>,<upper number>]}
+Do not include type, unit, operator, comparison symbols, explanations, or other fields. The question already specifies the units and comparison direction.
+
+Final JSON output:

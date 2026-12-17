@@ -1,0 +1,19 @@
+﻿file,field,parent_field,type,required,description,allowed_values_or_structure,notes
+DiaGNumQA_diabetes_guideline_questions_v1.json,question_id,,string,yes,Stable unique question identifier.,"Three-digit source index, a t or f marker, and a five-digit item number (for example, 002-t00001).","Unique across all 1,232 records."
+DiaGNumQA_diabetes_guideline_questions_v1.json,fill_question,,string,yes,Clinician-authored English numerical question presented to the model.,Non-empty free text with one answer request and explicit units/comparison context where needed.,This is the only question text exposed for inference.
+DiaGNumQA_diabetes_guideline_questions_v1.json,numerical_gt,,object,yes,Structured reference numerical answer.,"Object with type, value, unit, and operator when applicable.",Only value is used for exact numerical scoring.
+DiaGNumQA_diabetes_guideline_questions_v1.json,type,numerical_gt,string,yes,Form of the reference answer.,point | interval | threshold,Answer schema only; not an analytical or clinical stratum.
+DiaGNumQA_diabetes_guideline_questions_v1.json,value,numerical_gt,number | array[number],yes,Finite reference value or ordered interval endpoints.,point/threshold: number; interval: two ascending numbers.,Scoring compares this value numerically; 7 and 7.0 are equivalent.
+DiaGNumQA_diabetes_guideline_questions_v1.json,unit,numerical_gt,string,yes,Contextual unit metadata.,Non-empty unit string stated or constrained by the question.,Units are not independently scored.
+DiaGNumQA_diabetes_guideline_questions_v1.json,operator,numerical_gt,string,yes for threshold,Comparison operator for a threshold answer.,> | >= | < | <=,Present only for numerical_gt.type=threshold; not independently scored.
+DiaGNumQA_diabetes_guideline_questions_v1.json,context,,string,yes,Source title and minimal in-document locator.,"Source-registry title, followed by ' | ', followed by an opaque locator such as T001P01 or F002.","No guideline full text, table title text, figure legend, or original source table is included."
+DiaGNumQA_diabetes_guideline_questions_v1.json,year,,integer,yes,Year assigned to the selected source version.,2024 | 2025 | 2026,Consistent within each DOI/URL.
+DiaGNumQA_diabetes_guideline_questions_v1.json,country/region,,string,yes,Regional guideline family.,China | United States | Europe,The source registry uses the same English region labels.
+DiaGNumQA_diabetes_guideline_questions_v1.json,DOI/URL,,string,yes,Persistent identifier or exact public source URL.,DOI or exact URL; must match one source_registry.csv row.,No underlying source document is redistributed.
+DiaGNumQA_diabetes_guideline_questions_v1.json,stage,,string,yes,Primary clinical task encoded by the question.,Diagnosis | Treatment | Follow-up,The former Chinese labels map in this order to the public English labels.
+source_registry.csv,Rank,,integer,yes,Source row number in the Supplementary Table 1 contract.,1 through 54,Field name is intentionally identical to Supplementary Table 1.
+source_registry.csv,Guideline/Document title,,string,yes,Source title recorded in Supplementary Table 1.,Non-empty title.,Field name is intentionally identical to Supplementary Table 1.
+source_registry.csv,Region,,string,yes,Source region recorded in Supplementary Table 1.,China | United States | Europe,Uses the same region labels as the question records.
+source_registry.csv,Year,,integer,yes,Source year recorded in Supplementary Table 1.,2024 | 2025 | 2026,Consistent with the year assigned to matching question records.
+source_registry.csv,DOI/URL,,string,yes,Source DOI or exact URL.,Unique DOI or exact URL; matches DOI/URL in the question file.,54 unique source identifiers.
+source_registry.csv,Question count,,integer,yes,Number of question records linked to the source.,"Positive integer; all rows sum to 1,232.",Recomputed from the public question file during validation.

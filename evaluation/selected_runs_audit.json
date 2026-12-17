@@ -1,0 +1,439 @@
+{
+  "generated_at": "2026-12-03T09:15:30.834051+00:00",
+  "audited_runs": 27,
+  "all_passed": true,
+  "runs": [
+    {
+      "file": "deepseek-v4-1-flash/one-shot-cot/results.json",
+      "model": "DeepSeek-V4.1-Flash-1017",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "deepseek-v4-1-flash/zero-shot-cot/results.json",
+      "model": "DeepSeek-V4.1-Flash-1017",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "deepseek-v4-1-flash/zero-shot-direct/results.json",
+      "model": "DeepSeek-V4.1-Flash-1017",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gemma-3-27b-it/one-shot-cot/results.json",
+      "model": "Gemma-3-27B-IT",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gemma-3-27b-it/zero-shot-cot/results.json",
+      "model": "Gemma-3-27B-IT",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gemma-3-27b-it/zero-shot-direct/results.json",
+      "model": "Gemma-3-27B-IT",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gpt-6-1-sol/one-shot-cot/results.json",
+      "model": "GPT-6.1-Sol",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gpt-6-1-sol/zero-shot-cot/results.json",
+      "model": "GPT-6.1-Sol",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "gpt-6-1-sol/zero-shot-direct/results.json",
+      "model": "GPT-6.1-Sol",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "huatuogpt-3-32b/one-shot-cot/results.json",
+      "model": "HuatuoGPT-3-32B",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "huatuogpt-3-32b/zero-shot-cot/results.json",
+      "model": "HuatuoGPT-3-32B",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "huatuogpt-3-32b/zero-shot-direct/results.json",
+      "model": "HuatuoGPT-3-32B",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "lingshu-7b/one-shot-cot/results.json",
+      "model": "Lingshu-7B",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "lingshu-7b/zero-shot-cot/results.json",
+      "model": "Lingshu-7B",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "lingshu-7b/zero-shot-direct/results.json",
+      "model": "Lingshu-7B",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "medgemma-27b-text-it/one-shot-cot/results.json",
+      "model": "MedGemma-27B-Text-IT",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "medgemma-27b-text-it/zero-shot-cot/results.json",
+      "model": "MedGemma-27B-Text-IT",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "medgemma-27b-text-it/zero-shot-direct/results.json",
+      "model": "MedGemma-27B-Text-IT",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen2-5-vl-7b-instruct/one-shot-cot/results.json",
+      "model": "Qwen2.5-VL-7B-Instruct",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen2-5-vl-7b-instruct/zero-shot-cot/results.json",
+      "model": "Qwen2.5-VL-7B-Instruct",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen2-5-vl-7b-instruct/zero-shot-direct/results.json",
+      "model": "Qwen2.5-VL-7B-Instruct",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen3-32b-awq/one-shot-cot/results.json",
+      "model": "Qwen3-32B-AWQ",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen3-32b-awq/zero-shot-cot/results.json",
+      "model": "Qwen3-32B-AWQ",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen3-32b-awq/zero-shot-direct/results.json",
+      "model": "Qwen3-32B-AWQ",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen4-max/one-shot-cot/results.json",
+      "model": "Qwen4-Max",
+      "prompt_mode": "one-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen4-max/zero-shot-cot/results.json",
+      "model": "Qwen4-Max",
+      "prompt_mode": "zero-shot-cot",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    },
+    {
+      "file": "qwen4-max/zero-shot-direct/results.json",
+      "model": "Qwen4-Max",
+      "prompt_mode": "zero-shot-direct",
+      "checks": {
+        "question_count_1232": true,
+        "completed_count_1232": true,
+        "row_count_1232": true,
+        "unique_ids_complete": true,
+        "task_counts_match": true,
+        "no_request_errors": true,
+        "score_sum_matches": true,
+        "manifest_matches": true
+      },
+      "passed": true
+    }
+  ]
+}

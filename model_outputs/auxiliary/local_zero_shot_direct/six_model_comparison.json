@@ -1,0 +1,355 @@
+{
+  "generated_at": "2026-11-20T17:07:54.027278+08:00",
+  "source_dataset": "[SOURCE_PROJECT]/dataset/2026年11月15日专注糖尿病.json",
+  "primary_rule": "original full-run CSV before post-run repairs",
+  "models": {
+    "Qwen3-32B-AWQ": {
+      "overall": {
+        "n": 1232,
+        "correct": 581,
+        "accuracy": 0.4715909090909091,
+        "wilson_95_low": 0.4438477064903474,
+        "wilson_95_high": 0.4995107239131789,
+        "parse_failures": 0,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 225,
+          "accuracy": 0.5011135857461024,
+          "wilson_95_low": 0.4550526226154969,
+          "wilson_95_high": 0.5471556557576984,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 178,
+          "accuracy": 0.445,
+          "wilson_95_low": 0.3970507860416546,
+          "wilson_95_high": 0.49399556633511804,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 178,
+          "accuracy": 0.46475195822454307,
+          "wilson_95_low": 0.41539922177437105,
+          "wilson_95_high": 0.51480474322382,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 651,
+        "parse_failure": 0,
+        "request_error": 0
+      },
+      "post_run_repair": null
+    },
+    "HuatuoGPT-3-32B": {
+      "overall": {
+        "n": 1232,
+        "correct": 583,
+        "accuracy": 0.4732142857142857,
+        "wilson_95_low": 0.44546104943201403,
+        "wilson_95_high": 0.5011340420913106,
+        "parse_failures": 0,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 232,
+          "accuracy": 0.5167037861915368,
+          "wilson_95_low": 0.4705359453623442,
+          "wilson_95_high": 0.562588230235587,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 185,
+          "accuracy": 0.4625,
+          "wilson_95_low": 0.41422725327343163,
+          "wilson_95_high": 0.5114861688016406,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 166,
+          "accuracy": 0.43342036553524804,
+          "wilson_95_low": 0.3846953187919445,
+          "wilson_95_high": 0.4834677262046386,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 649,
+        "parse_failure": 0,
+        "request_error": 0
+      },
+      "post_run_repair": null
+    },
+    "Lingshu-7B": {
+      "overall": {
+        "n": 1232,
+        "correct": 459,
+        "accuracy": 0.37256493506493504,
+        "wilson_95_low": 0.34600234897649296,
+        "wilson_95_high": 0.3999197531193247,
+        "parse_failures": 2,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 185,
+          "accuracy": 0.41202672605790647,
+          "wilson_95_low": 0.36743365045476867,
+          "wilson_95_high": 0.4581123580627939,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 132,
+          "accuracy": 0.33,
+          "wilson_95_low": 0.28572827595866784,
+          "wilson_95_high": 0.377505904114993,
+          "parse_failures": 2,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 142,
+          "accuracy": 0.370757180156658,
+          "wilson_95_low": 0.32389131768843016,
+          "wilson_95_high": 0.4201898873049371,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 771,
+        "parse_failure": 2,
+        "request_error": 0
+      },
+      "post_run_repair": {
+        "file": "[SOURCE_RESULTS]/lingshu-7b-full/EXP_NORAG_20261119_142731_3B29_repaired_results.csv",
+        "changed_question_ids": [
+          471,
+          792
+        ],
+        "correct": 461,
+        "parsed": 1232
+      }
+    },
+    "Qwen2.5-VL-7B-Instruct": {
+      "overall": {
+        "n": 1232,
+        "correct": 457,
+        "accuracy": 0.37094155844155846,
+        "wilson_95_low": 0.3444079593423153,
+        "wilson_95_high": 0.398277481633704,
+        "parse_failures": 1,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 187,
+          "accuracy": 0.41648106904231624,
+          "wilson_95_low": 0.37177940709278695,
+          "wilson_95_high": 0.4625997149175572,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 126,
+          "accuracy": 0.315,
+          "wilson_95_low": 0.2714209156648816,
+          "wilson_95_high": 0.3620986332388081,
+          "parse_failures": 1,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 144,
+          "accuracy": 0.37597911227154046,
+          "wilson_95_low": 0.32892655843325075,
+          "wilson_95_high": 0.4254947998937178,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 774,
+        "parse_failure": 1,
+        "request_error": 0
+      },
+      "post_run_repair": {
+        "file": "[SOURCE_RESULTS]/qwen2.5-vl-7b-instruct-full/EXP_NORAG_20261119_142827_394C_repaired_results.csv",
+        "changed_question_ids": [
+          792
+        ],
+        "correct": 458,
+        "parsed": 1232
+      }
+    },
+    "Gemma-3-27B-IT": {
+      "overall": {
+        "n": 1232,
+        "correct": 603,
+        "accuracy": 0.48944805194805197,
+        "wilson_95_low": 0.461610638702352,
+        "wilson_95_high": 0.5173510640189578,
+        "parse_failures": 0,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 221,
+          "accuracy": 0.4922048997772829,
+          "wilson_95_low": 0.4462249452601349,
+          "wilson_95_high": 0.5383171061274974,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 185,
+          "accuracy": 0.4625,
+          "wilson_95_low": 0.41422725327343163,
+          "wilson_95_high": 0.5114861688016406,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 197,
+          "accuracy": 0.5143603133159269,
+          "wilson_95_low": 0.46441256957236376,
+          "wilson_95_high": 0.5640228520950399,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 629,
+        "parse_failure": 0,
+        "request_error": 0
+      },
+      "post_run_repair": null
+    },
+    "MedGemma-27B-Text-IT": {
+      "overall": {
+        "n": 1232,
+        "correct": 612,
+        "accuracy": 0.4967532467532468,
+        "wilson_95_low": 0.4688875230047774,
+        "wilson_95_high": 0.5246391547556257,
+        "parse_failures": 1,
+        "request_errors": 0
+      },
+      "by_task": {
+        "Diagnosis": {
+          "n": 449,
+          "correct": 232,
+          "accuracy": 0.5167037861915368,
+          "wilson_95_low": 0.4705359453623442,
+          "wilson_95_high": 0.562588230235587,
+          "parse_failures": 1,
+          "request_errors": 0
+        },
+        "Treatment": {
+          "n": 400,
+          "correct": 172,
+          "accuracy": 0.43,
+          "wilson_95_low": 0.3823760406443324,
+          "wilson_95_high": 0.47895568056246907,
+          "parse_failures": 0,
+          "request_errors": 0
+        },
+        "Follow-up": {
+          "n": 383,
+          "correct": 208,
+          "accuracy": 0.5430809399477807,
+          "wilson_95_low": 0.4930110913544092,
+          "wilson_95_high": 0.5922951736478018,
+          "parse_failures": 0,
+          "request_errors": 0
+        }
+      },
+      "wrong_answer_breakdown": {
+        "wrong_with_numeric_prediction": 619,
+        "parse_failure": 1,
+        "request_error": 0
+      },
+      "post_run_repair": null
+    }
+  },
+  "paired_comparisons": [
+    {
+      "left": "Qwen3-32B-AWQ",
+      "right": "HuatuoGPT-3-32B",
+      "left_only": 85,
+      "right_only": 87,
+      "both_correct": 496,
+      "both_wrong": 564,
+      "right_minus_left_percentage_points": 0.16233766233766234,
+      "source_cluster_bootstrap_95_low_pp": -2.1316033364226135,
+      "source_cluster_bootstrap_95_high_pp": 2.719298245614035,
+      "source_document_count": 53,
+      "mcnemar_exact_two_sided_p": 0.9392502353738346
+    },
+    {
+      "left": "Qwen2.5-VL-7B-Instruct",
+      "right": "Lingshu-7B",
+      "left_only": 75,
+      "right_only": 77,
+      "both_correct": 382,
+      "both_wrong": 698,
+      "right_minus_left_percentage_points": 0.16233766233766234,
+      "source_cluster_bootstrap_95_low_pp": -1.9891500904159132,
+      "source_cluster_bootstrap_95_high_pp": 2.07532667179093,
+      "source_document_count": 53,
+      "mcnemar_exact_two_sided_p": 0.9353893704780424
+    },
+    {
+      "left": "Gemma-3-27B-IT",
+      "right": "MedGemma-27B-Text-IT",
+      "left_only": 87,
+      "right_only": 96,
+      "both_correct": 516,
+      "both_wrong": 533,
+      "right_minus_left_percentage_points": 0.7305194805194806,
+      "source_cluster_bootstrap_95_low_pp": -1.5625,
+      "source_cluster_bootstrap_95_high_pp": 2.862254025044723,
+      "source_document_count": 53,
+      "mcnemar_exact_two_sided_p": 0.5543865913391656
+    }
+  ],
+  "overlap": {
+    "question_count": 1232,
+    "all_six_correct": 240,
+    "all_six_wrong": 362,
+    "at_least_one_correct": 870,
+    "all_six_wrong_by_task": {
+      "Diagnosis": 131,
+      "Treatment": 137,
+      "Follow-up": 94
+    },
+    "task_totals": {
+      "Diagnosis": 449,
+      "Treatment": 400,
+      "Follow-up": 383
+    }
+  }
+}

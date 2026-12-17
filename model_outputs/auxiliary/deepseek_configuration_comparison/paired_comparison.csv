@@ -1,0 +1,5 @@
+scope,prompt_mode,task,questions,paired_comparisons,thinking_on_correct,thinking_off_correct,thinking_on_percent,thinking_off_percent,delta_percentage_points,ci_low,ci_high,on_only,off_only
+pooled_across_prompt_modes,equally_weighted,overall,1232,3696,2537,2444,68.64177489177489,66.12554112554112,2.5162337662337646,0.892857142857143,4.139610389610392,339,246
+pooled_across_prompt_modes,equally_weighted,diagnosis,449,1347,930,935,69.04231625835189,69.4135115070527,-0.3711952487008165,-2.895322939866368,2.152932442464736,93,98
+pooled_across_prompt_modes,equally_weighted,treatment,400,1200,811,744,67.58333333333333,62.0,5.583333333333334,2.8333333333333326,8.416666666666664,123,56
+pooled_across_prompt_modes,equally_weighted,follow-up,383,1149,796,765,69.27763272410792,66.57963446475196,2.6979982593559604,-0.5221932114882506,5.831157528285466,123,92

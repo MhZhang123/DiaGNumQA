@@ -1,0 +1,7 @@
+model,thinking,prompt_mode,questions,correct,accuracy_percent,diagnosis_correct,treatment_correct,follow_up_correct,parsed,truncated,result_json
+Qwen4-Max,enabled,zero-shot-direct,1232,914,74.18831168831169,335,291,288,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-enabled/zero-shot-direct/EXP_ZERO_SHOT_DIRECT_THINKING_BATCH_results.json
+Qwen4-Max,enabled,zero-shot-cot,1232,902,73.21428571428571,329,284,289,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-enabled/zero-shot-cot/EXP_ZERO_SHOT_COT_THINKING_BATCH_results.json
+Qwen4-Max,enabled,one-shot-cot,1232,916,74.35064935064935,338,284,294,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-enabled/one-shot-cot/EXP_ONE_SHOT_COT_THINKING_BATCH_results.json
+Qwen4-Max,disabled,zero-shot-direct,1232,871,70.69805194805195,330,274,267,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-disabled/zero-shot-direct/EXP_ZERO_SHOT_DIRECT_NO_THINKING_BATCH_results.json
+Qwen4-Max,disabled,zero-shot-cot,1232,875,71.02272727272727,321,274,280,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-disabled/zero-shot-cot/EXP_ZERO_SHOT_COT_NO_THINKING_BATCH_results.json
+Qwen4-Max,disabled,one-shot-cot,1232,888,72.07792207792208,321,283,284,1232,0,[SOURCE_RESULTS]/qwen4-max-batch/thinking-disabled/one-shot-cot/EXP_ONE_SHOT_COT_NO_THINKING_BATCH_results.json

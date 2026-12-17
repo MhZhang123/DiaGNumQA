@@ -1,0 +1,20 @@
+{
+  "diagnosis": {
+    "id": "synthetic-diagnosis-v1",
+    "question": "In a synthetic screening protocol, an index score of 12 or higher triggers review. A patient's index score is 15. How many points above the threshold is the score? Enter only the number.",
+    "reasoning": "The threshold is 12 and the observed score is 15. Subtracting 12 from 15 gives 3 points.",
+    "value": 3
+  },
+  "treatment": {
+    "id": "synthetic-treatment-v1",
+    "question": "In a synthetic treatment schedule, the prescribed dose is 20 mg per day for 5 days. What is the total prescribed dose in mg? Enter only the number.",
+    "reasoning": "The daily dose is 20 mg and the duration is 5 days. Multiplying 20 by 5 gives 100 mg.",
+    "value": 100
+  },
+  "follow-up": {
+    "id": "synthetic-follow-up-v1",
+    "question": "In a synthetic follow-up schedule, visits occur at weeks 3 and 8. How many weeks separate the visits? Enter only the number.",
+    "reasoning": "The visits occur at weeks 3 and 8. Subtracting 3 from 8 gives an interval of 5 weeks.",
+    "value": 5
+  }
+}

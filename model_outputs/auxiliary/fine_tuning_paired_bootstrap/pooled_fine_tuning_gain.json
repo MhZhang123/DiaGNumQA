@@ -1,0 +1,110 @@
+{
+  "method": "Question-paired percentile bootstrap; all nine comparisons for a question stay together",
+  "bootstrap_repetitions": 20000,
+  "random_seed": 260829,
+  "model_pairs": [
+    [
+      "MedGemma-27B-Text-IT",
+      "Gemma-3-27B-IT"
+    ],
+    [
+      "HuatuoGPT-3-32B",
+      "Qwen3-32B-AWQ"
+    ],
+    [
+      "Lingshu-7B",
+      "Qwen2.5-VL-7B-Instruct"
+    ]
+  ],
+  "prompt_modes": [
+    "zero-shot-direct",
+    "zero-shot-cot",
+    "one-shot-cot"
+  ],
+  "source_files": {
+    "zero-shot-direct/MedGemma-27B-Text-IT": "[SOURCE_RESULTS]/medgemma-27b-text-it-full/EXP_NORAG_20261119_182712_2020_results.csv",
+    "zero-shot-direct/Gemma-3-27B-IT": "[SOURCE_RESULTS]/gemma-3-27b-it-full/EXP_NORAG_20261119_171625_0077_results.csv",
+    "zero-shot-direct/HuatuoGPT-3-32B": "[SOURCE_RESULTS]/huatuogpt-3-32b-full/EXP_NORAG_20261119_125428_21F3_results.csv",
+    "zero-shot-direct/Qwen3-32B-AWQ": "[SOURCE_RESULTS]/qwen3-32b-awq-full/EXP_NORAG_20261119_105343_00D9_results.csv",
+    "zero-shot-direct/Lingshu-7B": "[SOURCE_RESULTS]/lingshu-7b-full/EXP_NORAG_20261119_142731_3B29_results.csv",
+    "zero-shot-direct/Qwen2.5-VL-7B-Instruct": "[SOURCE_RESULTS]/qwen2.5-vl-7b-instruct-full/EXP_NORAG_20261119_142827_394C_results.csv",
+    "zero-shot-cot/MedGemma-27B-Text-IT": "[SOURCE_RESULTS]/zero-shot-cot/MedGemma-27B-Text-IT/EXP_ZERO_SHOT_COT_20261120_180737_1052_results.csv",
+    "zero-shot-cot/Gemma-3-27B-IT": "[SOURCE_RESULTS]/zero-shot-cot/Gemma-3-27B-IT/EXP_ZERO_SHOT_COT_20261120_173959_814E_results.csv",
+    "zero-shot-cot/HuatuoGPT-3-32B": "[SOURCE_RESULTS]/zero-shot-cot/HuatuoGPT-3-32B/EXP_ZERO_SHOT_COT_20261120_175803_49D3_results.csv",
+    "zero-shot-cot/Qwen3-32B-AWQ": "[SOURCE_RESULTS]/zero-shot-cot/Qwen3-32B-AWQ/EXP_ZERO_SHOT_COT_20261120_173954_F9CF_results.csv",
+    "zero-shot-cot/Lingshu-7B": "[SOURCE_RESULTS]/zero-shot-cot/Lingshu-7B/EXP_ZERO_SHOT_COT_20261120_173949_7FE7_results.csv",
+    "zero-shot-cot/Qwen2.5-VL-7B-Instruct": "[SOURCE_RESULTS]/zero-shot-cot/Qwen2.5-VL-7B-Instruct/EXP_ZERO_SHOT_COT_20261120_174650_794B_results.csv",
+    "one-shot-cot/MedGemma-27B-Text-IT": "[SOURCE_RESULTS]/one-shot-cot/MedGemma-27B-Text-IT/EXP_ONE_SHOT_COT_20261120_180737_055E_results.csv",
+    "one-shot-cot/Gemma-3-27B-IT": "[SOURCE_RESULTS]/one-shot-cot/Gemma-3-27B-IT/EXP_ONE_SHOT_COT_20261120_173959_D7F0_results.csv",
+    "one-shot-cot/HuatuoGPT-3-32B": "[SOURCE_RESULTS]/one-shot-cot/HuatuoGPT-3-32B/EXP_ONE_SHOT_COT_20261120_175803_89CE_results.csv",
+    "one-shot-cot/Qwen3-32B-AWQ": "[SOURCE_RESULTS]/one-shot-cot/Qwen3-32B-AWQ/EXP_ONE_SHOT_COT_20261120_173954_4E0D_results.csv",
+    "one-shot-cot/Lingshu-7B": "[SOURCE_RESULTS]/one-shot-cot/Lingshu-7B/EXP_ONE_SHOT_COT_20261120_173949_0142_results.csv",
+    "one-shot-cot/Qwen2.5-VL-7B-Instruct": "[SOURCE_RESULTS]/one-shot-cot/Qwen2.5-VL-7B-Instruct/EXP_ONE_SHOT_COT_20261120_174650_F833_results.csv"
+  },
+  "rows": [
+    {
+      "task": "Overall",
+      "questions": 1232,
+      "paired_comparisons": 11088,
+      "medical_correct": 5098,
+      "medical_accuracy_percent": 45.977633477633475,
+      "base_correct": 4986,
+      "base_accuracy_percent": 44.967532467532465,
+      "medical_only_correct": 992,
+      "base_only_correct": 880,
+      "both_correct": 4106,
+      "both_wrong": 5110,
+      "delta_percentage_points": 1.0101010101010102,
+      "ci_95_low_percentage_points": 0.10822510822510824,
+      "ci_95_high_percentage_points": 1.9029581529581503
+    },
+    {
+      "task": "Diagnosis",
+      "questions": 449,
+      "paired_comparisons": 4041,
+      "medical_correct": 1974,
+      "medical_accuracy_percent": 48.84929472902747,
+      "base_correct": 1927,
+      "base_accuracy_percent": 47.68621628309824,
+      "medical_only_correct": 348,
+      "base_only_correct": 301,
+      "both_correct": 1626,
+      "both_wrong": 1766,
+      "delta_percentage_points": 1.1630784459292254,
+      "ci_95_low_percentage_points": -0.32170254887404093,
+      "ci_95_high_percentage_points": 2.6231130908191034
+    },
+    {
+      "task": "Treatment",
+      "questions": 400,
+      "paired_comparisons": 3600,
+      "medical_correct": 1500,
+      "medical_accuracy_percent": 41.666666666666664,
+      "base_correct": 1474,
+      "base_accuracy_percent": 40.94444444444444,
+      "medical_only_correct": 310,
+      "base_only_correct": 284,
+      "both_correct": 1190,
+      "both_wrong": 1816,
+      "delta_percentage_points": 0.7222222222222222,
+      "ci_95_low_percentage_points": -0.9166666666666663,
+      "ci_95_high_percentage_points": 2.333333333333331
+    },
+    {
+      "task": "Follow-up",
+      "questions": 383,
+      "paired_comparisons": 3447,
+      "medical_correct": 1624,
+      "medical_accuracy_percent": 47.11343196982884,
+      "base_correct": 1585,
+      "base_accuracy_percent": 45.98201334493763,
+      "medical_only_correct": 334,
+      "base_only_correct": 295,
+      "both_correct": 1290,
+      "both_wrong": 1528,
+      "delta_percentage_points": 1.1314186248912097,
+      "ci_95_low_percentage_points": -0.46417174354511154,
+      "ci_95_high_percentage_points": 2.7560197272991003
+    }
+  ]
+}

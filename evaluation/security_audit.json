@@ -1,0 +1,42 @@
+{
+  "schema_version": "security-audit-v1",
+  "generated_at": "2026-12-17T07:47:05.478001+00:00",
+  "root": "DiaGNumQA",
+  "status": "pass",
+  "checks": {
+    "secrets": true,
+    "absolute_paths": true,
+    "html_or_latex_tables": true,
+    "large_files": true,
+    "original_guide_fragments": true
+  },
+  "large_file_threshold_bytes": 10485760,
+  "counts": {
+    "secrets": 0,
+    "absolute_paths": 0,
+    "html_or_latex_tables": 0,
+    "large_files": 0,
+    "original_guide_fragments": 0
+  },
+  "findings": {
+    "secrets": [],
+    "absolute_paths": [],
+    "html_or_latex_tables": [],
+    "large_files": [],
+    "original_guide_fragments": []
+  },
+  "source_guide_corpus": {
+    "files": 89,
+    "english_tokens": 1924942,
+    "cjk_overlapping_chunks_scanned": 2433,
+    "fingerprint_count": 1383773,
+    "english_fragment_words": 12,
+    "cjk_fragment_characters": 30,
+    "scanned": true
+  },
+  "notes": [
+    "Secret and fragment findings deliberately omit matched text.",
+    "Bibliographic source_registry.csv and context locator fields are exempt from fragment scanning.",
+    "Fragment matching uses exact 12-word English or 30-character CJK sequences."
+  ]
+}
